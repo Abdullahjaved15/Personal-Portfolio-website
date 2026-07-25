@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="10" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+  
+  <!-- Dark Slate Background with Neon Cyan Gradient Border -->
+  <rect width="460" height="460" x="26" y="26" rx="130" fill="#0f172a" stroke="url(#cyanGrad)" stroke-width="28" filter="url(#glow)" />
+  
+  <!-- Subtle Inner Glow -->
+  <circle cx="256" cy="256" r="170" fill="url(#cyanGrad)" opacity="0.15" />
+  
+  <!-- Monogram AJ -->
+  <text x="256" y="315" font-family="'JetBrains Mono', 'Inter', system-ui, -apple-system, sans-serif" font-size="210" font-weight="900" text-anchor="middle" fill="url(#cyanGrad)" letter-spacing="-6">AJ</text>
+  
+  <!-- Developer Accent Dots -->
+  <circle cx="206" cy="380" r="10" fill="#06b6d4" />
+  <circle cx="256" cy="380" r="10" fill="#3b82f6" />
+  <circle cx="306" cy="380" r="10" fill="#10b981" />
+</svg>
