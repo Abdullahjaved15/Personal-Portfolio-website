@@ -16,7 +16,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
     const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (prefersReducedMotion) return;
 
-    // GSAP Letter-Cascade Reveal for "Hi, I'm Abdullah Javed" (under 1s)
+    // GSAP Letter-Cascade Reveal for the heading.
     const letters = headingLettersRef.current?.querySelectorAll('.char');
     if (letters && letters.length > 0) {
       gsap.fromTo(
@@ -136,8 +136,8 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
             <div className="text-xs text-slate-400 font-medium mt-1">Real Internships</div>
           </div>
           <div className="p-4 rounded-2xl bg-slate-900/70 border border-cyan-500/20 backdrop-blur-md text-center">
-            <div className="text-2xl sm:text-3xl font-black text-cyan-300">5</div>
-            <div className="text-xs text-slate-400 font-medium mt-1">Core Tech Projects</div>
+            <div className="text-2xl sm:text-3xl font-black text-cyan-300">12</div>
+            <div className="text-xs text-slate-400 font-medium mt-1">Portfolio Projects</div>
           </div>
           <div className="p-4 rounded-2xl bg-slate-900/70 border border-cyan-500/20 backdrop-blur-md text-center">
             <div className="text-2xl sm:text-3xl font-black text-slate-100">6/8</div>

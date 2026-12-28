@@ -11,7 +11,7 @@ interface AllProjectsSectionProps {
 export const AllProjectsSection: React.FC<AllProjectsSectionProps> = ({ projects, onSelectProject }) => {
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
 
-  const categories = ['All', 'Web Application', 'Mobile Application', 'Tool'];
+  const categories = ['All', 'Business Software', 'Web Application', 'Mobile Application', 'Tool'];
 
   const filtered = selectedCategory === 'All'
     ? projects
@@ -30,7 +30,7 @@ export const AllProjectsSection: React.FC<AllProjectsSectionProps> = ({ projects
             All Engineering Projects
           </h2>
           <p className="text-slate-400 max-w-xl text-sm sm:text-base">
-            Filter through all 5 authentic academic and professional applications created by Abdullah Javed.
+            Browse business software, web applications, mobile apps, and developer tools.
           </p>
         </div>
 

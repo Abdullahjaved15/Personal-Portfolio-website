@@ -16,7 +16,7 @@ export const PERSONAL_INFO = {
   github: "https://github.com/Abdullahjaved15",
   location: "Sahiwal / Islamabad, Pakistan",
   pitch: "CS undergrad building full-stack web & mobile apps",
-  bioParagraph: "Computer Science undergraduate at COMSATS University Islamabad (Sahiwal Campus) maintaining a 3.83/4.00 CGPA with 6 completed semesters (2023–2027) and 3 professional industry internships. Specializing in high-performance full-stack web engineering (React, MERN stack), cross-platform mobile app development (Flutter, Dart, Firebase), and core computer science fundamentals.",
+  bioParagraph: "Computer Science undergraduate at COMSATS University Islamabad (Sahiwal Campus) maintaining a 3.83/4.00 CGPA with 6 completed semesters (2023–2027) and four internships. Specializing in high-performance full-stack web engineering (React, MERN stack), cross-platform mobile app development (Flutter, Dart, Firebase), and core computer science fundamentals.",
   coreStrengths: [
     "Full-Stack Web Dev",
     "Cross-Platform Mobile Dev",
@@ -26,6 +26,13 @@ export const PERSONAL_INFO = {
   ]
 };
 
+const featuredRanks: Record<string, number> = {
+  "dealership-management-system": 1,
+  "clothing-shop-pos": 2,
+  "mobile-shop-pos": 3,
+  "fbr-integrated-pos": 4,
+};
+
 export const PROJECTS_DATA: Project[] = [
   {
     id: "global-e-mart",
@@ -33,11 +40,10 @@ export const PROJECTS_DATA: Project[] = [
     subtitle: "Modern E-Commerce Web Platform with React.js",
     category: "Web Application",
     typeLabel: "Web Application (React.js)",
-    featured: true,
-    featuredRank: 1,
+    featured: false,
     description: "Built during the Nexus AI Digital internship. Full-featured e-commerce website with responsive design and reusable component architecture, optimized frontend performance and state management.",
-    problemGoal: "Develop a high-conversion, blazingly fast e-commerce storefront with intuitive catalog browsing, product filtering, dynamic cart management, and seamless UI/UX across all device screens.",
-    approach: "Engineered modular React.js functional components, implemented structured state management, and optimized asset bundling for sub-second page loads. Integrated responsive grid systems and refined UI states in collaboration with design teammates.",
+    problemGoal: "Help shoppers browse products, filter the catalog and manage their cart on both phones and desktops.",
+    approach: "Engineered modular React.js functional components, implemented structured state management, and optimized asset bundling. Integrated responsive grid systems and refined UI states in collaboration with design teammates.",
     techStack: ["React.js", "JavaScript (ES6+)", "Tailwind CSS", "HTML5/CSS3", "REST APIs", "Git"],
     highlights: [
       "Built modular & reusable component hierarchy for product catalog, cart, and checkout",
@@ -57,8 +63,7 @@ export const PROJECTS_DATA: Project[] = [
     subtitle: "MERN Stack Wholesale Mandi Commerce & Real-Time Tracking",
     category: "Web Application",
     typeLabel: "Web Application (MERN Stack)",
-    featured: true,
-    featuredRank: 2,
+    featured: false,
     description: "Full-stack e-commerce platform for fruit mandi merchants to list produce, manage orders, and track transactions in real time. Includes RESTful APIs and a MongoDB schema handling merchant, product, and order data.",
     problemGoal: "Digitize traditional agricultural wholesale markets (fruit mandi) by enabling commission agents and merchants to list seasonal produce batches, manage fluctuating wholesale prices, and track buyer transactions transparently.",
     approach: "Designed a robust MERN architecture with MongoDB schemas for multi-merchant inventories, Express/Node.js RESTful API endpoints for order flows, and a dynamic React.js dashboard for merchant transaction analytics.",
@@ -81,8 +86,7 @@ export const PROJECTS_DATA: Project[] = [
     subtitle: "Cross-Platform Hospital Queue & Role-Based Care App",
     category: "Mobile Application",
     typeLabel: "Mobile Application (Flutter, Firebase, Dart)",
-    featured: true,
-    featuredRank: 3,
+    featured: false,
     description: "Hospital management mobile app with role-based access (Admin, Doctor, Patient), real-time queue tracking, and Firebase Authentication.",
     problemGoal: "Eliminate long physical hospital waiting lines and patient congestion through a real-time digital appointment and tokenized queue dispatching system.",
     approach: "Constructed a cross-platform Flutter application backed by Firebase Authentication and Firestore real-time listeners. Engineered role-based navigation guards separating Admin management, Doctor consultation queues, and Patient token trackers.",
@@ -105,8 +109,7 @@ export const PROJECTS_DATA: Project[] = [
     subtitle: "Interactive Cryptography Suite & Cipher Frequency Analyzer",
     category: "Tool",
     typeLabel: "Tool / Web Application (Python, JS, Cryptography)",
-    featured: true,
-    featuredRank: 4,
+    featured: false,
     description: "Web-based cryptography tool implementing multiple classical ciphers with an interactive interface for encryption, decryption, and analysis. Includes cryptanalysis features to break and analyze ciphertext across multiple cipher types.",
     problemGoal: "Provide security researchers and computer science students with an interactive, visual platform to experiment with classical encryption schemes, frequency analysis, and automated cryptanalytic cipher breaking.",
     approach: "Implemented algorithmic implementations of classical substitution, transposition, and polyalphabetic ciphers. Created automated frequency distribution analyzers and entropy metrics to assist in breaking unknown ciphertexts.",
@@ -145,7 +148,28 @@ export const PROJECTS_DATA: Project[] = [
       affiliation: "Mobile Utilities"
     },
     placeholderNote: "Screenshots, live deployment demo link, and repository walk-through will be updated by the developer."
-  }
+  },
+  ...[
+    ['dealership-management-system', 'Dealership Management System', 'Vehicle inventory, customer records and sales', 'A management system for organizing dealership inventory, customer records, and sales workflows in one place.', 'Keep vehicle stock, customer information, and sales activity organized through a clear dealership workflow.', ['Vehicle inventory organization', 'Customer and sales record management', 'Centralized dealership workflows']],
+    ['sports-arena-booking-system', 'Sports Arena Booking System', 'Desktop booking app · Python, Tkinter, PostgreSQL', 'A desktop booking app built with Python and Tkinter, using PostgreSQL to manage sports arena availability and reservations.', 'Make it easier to manage venue schedules and keep track of arena reservations.', ['Arena availability scheduling', 'Reservation management', 'PostgreSQL data storage']],
+    ['clothing-shop-pos', 'Clothing ERP', 'Retail sales and clothing inventory', 'A clothing ERP that connects product records, stock management and checkout.', 'Support everyday clothing retail sales while making it easier to track products and stock.', ['Retail checkout workflow', 'Clothing product records', 'Stock management']],
+    ['mobile-shop-pos', 'Mobile Shop ERP', 'Mobile retail sales and stock management', 'A mobile shop ERP that brings inventory and sales records into one view.', 'Bring sales and product stock records together for a more organized mobile shop workflow.', ['Sales transaction records', 'Mobile product inventory', 'Shop operations overview']],
+    ['fbr-integrated-pos', 'FBR Integrated POS', 'Retail point of sale with FBR integration', 'A point of sale project built around retail checkout workflows and FBR integration.', 'Support retail sales workflows with point of sale operations connected to FBR.', ['Point of sale checkout', 'FBR integration', 'Retail transaction workflow']],
+    ['water-supply-management', 'Water Supply Management Software', 'Water supply operations and customer records', 'Management software for organizing water supply operations, customer information, and service records.', 'Keep customer and water supply service information accessible in one organized system.', ['Customer records', 'Supply service management', 'Organized operational information']],
+    ['toy-store-pos', 'Toy Store POS', 'Toy retail checkout and inventory', 'A point of sale system for toy stores to manage retail checkout and organize store inventory.', 'Support toy store sales and make product inventory easier to manage.', ['Retail checkout workflow', 'Toy product records', 'Inventory organization']]
+  ].map(([id, title, subtitle, description, problemGoal, highlights]) => ({
+    id, title, subtitle, description, problemGoal, highlights,
+    category: 'Business Software' as const,
+    typeLabel: id === 'sports-arena-booking-system' ? 'Desktop Application · Python, Tkinter, PostgreSQL' : 'PERN Stack · PostgreSQL, Express, React, Node.js',
+    featured: Boolean(featuredRanks[String(id)]),
+    featuredRank: featuredRanks[String(id)],
+    approach: 'Designed around the core business workflows, with a focus on keeping day-to-day records and operations organized.',
+    techStack: id === 'sports-arena-booking-system'
+      ? ['Python', 'Tkinter', 'PostgreSQL']
+      : ['PostgreSQL', 'Express.js', 'React.js', 'Node.js'],
+    metaInfo: { role: 'Developer', timeline: 'Project' },
+    placeholderNote: 'Screenshots and additional project details can be added as they become available.'
+  } as Project))
 ];
 
 export const EXPERIENCES_DATA: ExperienceItem[] = [
@@ -188,6 +212,20 @@ export const EXPERIENCES_DATA: ExperienceItem[] = [
       "Implemented state management solutions and responsive UI design following best practices for mobile app architecture."
     ],
     technologies: ["Flutter", "Dart", "State Management", "Mobile UI/UX", "Scalable Architecture"]
+  },
+  {
+    id: "comsats-software-house",
+    role: "Software Developer Intern",
+    company: "COMSATS Software House (CUI Sahiwal)",
+    location: "Sahiwal, Pakistan",
+    period: "15 Jul 2026 – 21 Aug 2026 · 6 weeks",
+    order: 4,
+    bullets: [
+      "Contributed to CUI ORIC, CUI EVPs, and CUI Stock software projects at CUI Sahiwal.",
+      "Worked on software development, database design and integration, API development, and user authentication and authorization.",
+      "Collaborated with team members to deliver functional software solutions."
+    ],
+    technologies: ["Software Development", "Database Design", "Database Integration", "API Development", "Authentication & Authorization"]
   }
 ];
 
@@ -242,3 +280,4 @@ export const SKILL_CATEGORIES_DATA: SkillCategory[] = [
     skills: ["Git", "GitHub", "Firebase", "VS Code", "Android Studio"]
   }
 ];
+

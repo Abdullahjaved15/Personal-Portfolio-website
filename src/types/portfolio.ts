@@ -1,4 +1,4 @@
-export type ProjectCategory = 'Web Application' | 'Mobile Application' | 'Tool';
+export type ProjectCategory = 'Web Application' | 'Mobile Application' | 'Business Software' | 'Tool';
 
 export interface Project {
   id: string;

@@ -15,7 +15,7 @@ export const ExperienceSection: React.FC = () => {
           Industry Experience
         </h2>
         <p className="text-slate-400 max-w-2xl text-sm sm:text-base">
-          Proven track record across 3 completed virtual and remote internships delivering production-ready web and mobile solutions.
+          Experience across four software development internships, including web, mobile, and on-site project work.
         </p>
       </div>
 
